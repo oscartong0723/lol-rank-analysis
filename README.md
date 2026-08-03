@@ -5,8 +5,9 @@ question players argue about but rarely measure:
 
 > **Which early, player-influenced factors actually track winning — and do they change with rank?**
 
-I'm a long-time high-elo player, so this sits where most analytics projects can't: a full
-data pipeline *plus* the domain sense to tell a real signal from a statistical artifact.
+I'm a long-time League of Legends player — once peaked around top-100 on the Taiwan server in early season — 
+so this sits where most analytics projects can't: a full data pipeline plus the domain sense to tell a real 
+signal from a statistical artifact.
 
 ---
 
